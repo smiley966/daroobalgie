@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>daroobalgie</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="images/logo.png" type="image/png" sizes="16x16">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Montserrat:wght@700&family=Work+Sans:wght@100&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="main">
+    <header class="animate" data-animate-delay="1">
+        <a href="dashboard.php">
+          <img src="images/logo.png" class="logo animate" data-animate-delay="2" alt="Logo">
+        </a>
+      <input type="checkbox" id="menu-toggle">
+  <label for="menu-toggle" class="bx bx-menu" id="menu-icon"></label>
+
+  <!-- Responsive nav menu -->
+  <nav class="buttons navbar animate" data-animate-delay="3">
+    <ul>
+      <li><a href="index.html" class="animate" data-animate-delay="1">Home</a></li>
+      <li><a href="about.html" class="animate" data-animate-delay="2">About Us</a></li>
+      <li><a href="services.html" class="active animate" data-animate-delay="3">Services</a></li>
+      <li><a href="gallery.html" class="animate" data-animate-delay="4">Gallery</a></li>
+      <li><a href="contacts.html" class="animate" data-animate-delay="5">Contact</a></li>
+      <li><a href="testimonials.html" class="animate" data-animate-delay="6">Testimonials</a></li>
+    </ul>
+  </nav>
+    </header>
+	
+    <section class="water-containers animate" data-animate-delay="1">
+      <div class="container-card animate" data-animate-delay="2">
+        <img src="images/services1.png" alt="Water Jerry Can">
+        <div class="container-text">
+          <h3 class="animate" data-animate-delay="1">Water Jerry Can</h3>
+          <p class="animate" data-animate-delay="2">Ranging from 5 to 10 liters, this container has a clear plastic body, a blue lid, and a faucet, making it perfect for camping, road trips, and outdoor use. Its lightweight design ensures easy portability, while the durable materials provide long-lasting use even in rugged conditions.</p>
+        </div>
+      </div>
+    
+      <div class="container-card animate" data-animate-delay="1">
+        <img src="images/services2.png" alt="5-gallon water bottle">
+        <div class="container-text">
+          <h3 class="animate" data-animate-delay="1">5-gallon water bottle</h3>
+          <p class="animate" data-animate-delay="2">Designed to hold 18.9 liters (5 gallons), this container fits perfectly with water dispensers. It is a popular choice for homes and offices, ensuring a steady supply of clean drinking water with its reliable and convenient design.</p>
+        </div>
+      </div>
+    
+      <div class="container-card animate" data-animate-delay="1">
+        <img src="images/services3.png" alt="Portable Water Dispenser">
+        <div class="container-text">
+          <h3 class="animate" data-animate-delay="1">Portable Water Dispenser</h3>
+          <p class="animate" data-animate-delay="2">Designed to hold 18.9 liters (5 gallons), this container fits perfectly with water dispensers. It is a popular choice for homes and offices, ensuring a steady supply of clean drinking water with its reliable and convenient design.</p>
+        </div>
+      </div>
+    
+      <div class="reminder-card animate" data-animate-delay="1">
+        <h3 class="animate" data-animate-delay="1">Just a Friendly Reminder!</h3>
+        <p class="animate" data-animate-delay="2">If your container size isn't listed, click the button to select 'Other', enter the details, and place your order easily.</p>
+        <button href="#" class="order-button animate" id="openModal" data-animate-delay="3">Order Now</button>
+      </div>
+
+<!-- pop up message -->
+<div id="orderModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h2>PLACE YOUR ORDER</h2>
+    <form action="order_process.php" method="POST">
+  <input type="text" name="name" placeholder="Name:" required>
+  <input type="text" name="contact_number" placeholder="Contact Number:" required>
+  <input type="text" name="address" placeholder="Delivery Address:" required>
+
+  <select name="container_type" id="containerSelect" required>
+    <option value="">Container Type:</option>
+    <option value="Water Jerry Can">Water Jerry Can</option>
+    <option value="5-gallon water bottle">5-gallon water bottle</option>
+    <option value="Portable Water Dispenser">Portable Water Dispenser</option>
+    <option value="Other">Other</option>
+  </select>
+  
+  <input type="text" name="otherContainer" id="otherContainer" placeholder="Please specify container type" style="display: none; margin-top: 10px;">
+  
+  <select name="quantity" required>
+    <option value="">Quantity:</option>
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+  </select>
+  <textarea name="message" placeholder="Message"></textarea>
+  <button type="submit" class="submit-btn">Submit</button>
+</form>
+  </div>
+</div>
+    </section>
+	
+	<footer class="animate" data-animate-delay="1">
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-left animate" data-animate-delay="1">
+            <h3 class="animate" data-animate-delay="1">Address</h3>
+            <div class="footer-address animate" data-animate-delay="2">
+              <span class="material-icons location-icon">location_on</span>
+              <p class="animate" data-animate-delay="2">416 Zamora Valenzuela, 1440 Metro Manila</p>
+            </div>
+          </div>
+
+          <div class="footer-center animate" data-animate-delay="2">
+            <div class="footer-inquiry-title">
+              <h3 class="animate" data-animate-delay="1">For inquiries contact us:</h3>
+            </div>
+            <div class="footer-contact-details animate" data-animate-delay="3">
+              <p class="animate" data-animate-delay="2">(02)82772436</p>
+              <p class="animate" data-animate-delay="3">Tel.No: 727-34-56</p>
+              <p class="animate" data-animate-delay="4">Cell.No: 0933-543-4930</p>
+            </div>
+            <div class="footer-contact-alt animate" data-animate-delay="4">
+              <p class="animate" data-animate-delay="5">0927-792-4575</p>
+            </div>
+          </div>
+
+          <div class="footer-right animate" data-animate-delay="3">
+            <p class="company-name animate" data-animate-delay="2">DAROOBALGIE</p>
+          </div>
+        </div>
+
+        <div class="footer-bottom animate" data-animate-delay="4">
+          <p class="animate" data-animate-delay="2">Copyright © 2025 Daroobalgie | All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
